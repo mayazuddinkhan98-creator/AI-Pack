@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "An open-source AI workspace to connect your own API keys, chat across multiple models, compare responses side by side, and manage conversations locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
